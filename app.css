@@ -252,3 +252,16 @@ mark{background:var(--tag);color:var(--tag-ink);border-radius:3px;padding:0 1px}
   #printArea .inv{border:0;padding:0}
   body{background:#fff;padding:0}
 }
+/* v1.2: import + sync */
+.sync.warn i{background:#FFC857}
+.form h3.sh{margin:10px 0 0;font-size:15px;font-weight:700;padding-top:12px;border-top:1px solid var(--line)}
+.form h3.sh:first-child{border-top:0;padding-top:0;margin-top:0}
+.imp-sum{display:flex;flex-wrap:wrap;gap:6px}
+.imp-prev{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+.imp-prev table{width:100%;border-collapse:collapse;font-size:13.5px}
+.imp-prev th,.imp-prev td{padding:7px 8px;text-align:start;border-bottom:1px solid var(--line);white-space:nowrap}
+.imp-prev td:first-child{white-space:normal;min-width:120px}
+.imp-prev th{background:var(--surface-2);font-weight:600;font-size:12.5px}
+.imp-prev .n{text-align:end;font-variant-numeric:tabular-nums}
+.imp-prev .code{font-family:var(--f-mono);font-size:12.5px}
+.imp-prev p.hint{margin:6px 8px}
